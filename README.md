@@ -23,6 +23,10 @@ I studied software engineering at a vocational high school (SMK) and started bui
 
 Claude Code, Codex, and OpenCode for building. GitHub for issues, pull requests, and automated checks.
 
+## People I learned from
+
+[Matt Pocock](https://github.com/mattpocock) · [Mario Zechner](https://github.com/badlogic) ([website](https://mariozechner.at/)) · [Ben Davis](https://github.com/bmdavis419) · [Theo Browne](https://github.com/t3dotgg) · [John Hammond](https://github.com/JohnHammond) (security, on [YouTube](https://www.youtube.com/@_JohnHammond))
+
 ## Contact
 
 I am looking for a junior role in AI-assisted product building, AI automation, QA, or implementation, remote or in Surabaya.
