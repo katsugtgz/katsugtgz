@@ -4,7 +4,7 @@
 
 I build web products by directing AI coding agents. I define what is needed, write the instructions, coordinate the work, and test the running product. AI agents write most of the code in my repositories.
 
-I studied software engineering at a vocational high school (SMK) and started building with AI agents in 2025. I am now learning TypeScript fundamentals so I can read and change more of the code myself.
+I studied software engineering at a vocational high school (SMK) and started building with AI agents in 2025. I am now learning more about prompting, agent tooling, pipelines, workflows, and orchestration.
 
 ## Main project
 
