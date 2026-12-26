@@ -25,8 +25,8 @@ I reconstructed these entries from dated records. Each one says what I saw, what
 | --- | --- | --- |
 | [Bara](https://github.com/katsugtgz/bara-karhutla) | Peatland fire early warning for Indonesia | [Demo](https://katsugtgz.github.io/bara-karhutla/) |
 | [Shollu Android](https://github.com/katsugtgz/shollu-android) | Offline-first prayer reminder | [APK](https://github.com/katsugtgz/shollu-android/releases/latest) |
-| [Kitten Math CPA](https://github.com/katsugtgz/kitten-math-cpa) | Early math practice for children | [Demo](https://katsugtgz.github.io/kitten-math-cpa/) |
-| [Pulung](https://github.com/katsugtgz/pulung-showcase) | Driving school demo with simulated accounts and payments | [Demo](https://pulung.vercel.app) |
+| [Kitten Math CPA](https://github.com/katsugtgz/kitten-math-cpa) | Counting and first sums for children | [Demo](https://katsugtgz.github.io/kitten-math-cpa/) |
+| [Pulung](https://github.com/katsugtgz/pulung-showcase) | Driving school demo with simulated accounts and payments | [Demo](https://www.pulung.web.id) |
 
 ## What I am learning
 
