@@ -1,66 +1,30 @@
-# Muhammad Naufal Mahdi · `@katsugtgz`
+# Muhammad Naufal Mahdi
 
-<p align="left">
-  <strong>Full-Stack Engineer · AI Systems</strong><br>
-  Agent orchestration · AI infrastructure · fullstack products
-</p>
+**AI-Assisted Product Builder** · Surabaya, Indonesia · [katsu.codes](https://katsu.codes)
 
-<p align="left">
-  <a href="https://katsu.codes"><img src="https://img.shields.io/badge/katsu.codes-visit-f1eee7?style=flat-square&labelColor=11110f" alt="Portfolio"></a>
-  <a href="https://github.com/katsugtgz"><img src="https://img.shields.io/badge/GitHub-@katsugtgz-f1eee7?style=flat-square&labelColor=11110f" alt="GitHub"></a>
-  <a href="https://discord.com/users/940513195108483092"><img src="https://img.shields.io/badge/Discord-connect-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord"></a>
-</p>
+I build web products by directing AI coding agents. I define what is needed, write the instructions, coordinate the work, and test the running product. AI agents write most of the code in my repositories.
 
-I build developer tools and products that connect a model, an interface, automation, and guardrails into one working system. I'm based in Surabaya, Indonesia, and open to remote junior or associate roles, paid internships, and collaborations.
+I studied software engineering at a vocational high school (SMK) and started building with AI agents in 2025. I am now learning TypeScript fundamentals so I can read and change more of the code myself.
 
-## What I'm exploring
+## Main project
 
-- Agent orchestration with role-based subagents, ownership, audit gates, and constrained permissions
-- AI infrastructure such as model routing, provider fallbacks, telemetry, and local-first workflows
-- Voice-to-structure workflows that turn spoken ideas into instructions an agent can run
-- Fullstack products with TypeScript, Go, Python, and Next.js
+**[EQ-Math](https://eq-math.com)** is the website and learning platform of my family's math tutoring business in Surabaya. I handle all of its technology, and it is still in active development. It is built with Laravel, React, and PostgreSQL. The source is private, but you can read the [case study](https://katsu.codes/work/eq-math).
 
-## Numbers, verified July 2026
+## Public projects
 
-| Signal | Verified value |
-| --- | --- |
-| AI-coding usage | **17.1B+ tokens** across **15K+ local sessions** |
-| Consistency | **50+ day** cross-tool streak |
-| GitHub activity | **370+ authored commits** linked to my current identity |
+| Project | What it does | Try it |
+| --- | --- | --- |
+| [Bara](https://github.com/katsugtgz/bara-karhutla) | Peatland fire early warning for Indonesia | [Demo](https://katsugtgz.github.io/bara-karhutla/) |
+| [Shollu Android](https://github.com/katsugtgz/shollu-android) | Offline-first prayer reminder | [APK](https://github.com/katsugtgz/shollu-android/releases/latest) |
+| [Kitten Math CPA](https://github.com/katsugtgz/kitten-math-cpa) | Early math practice for children | [Demo](https://katsugtgz.github.io/kitten-math-cpa/) |
+| [Pulung](https://github.com/katsugtgz/pulung-showcase) | Driving school demo with simulated accounts and payments | [Demo](https://pulung.vercel.app) |
 
-> These are floor values from July 2026 and they keep growing. Current evidence lives at [katsu.codes](https://katsu.codes). Tokscale, 9Router, and other tool telemetry overlap, so they are not additive.
+## Tools I use
 
-## Selected builds
+Claude Code, Codex, and OpenCode for building. GitHub for issues, pull requests, and automated checks.
 
-- **[EQ-Math](https://katsu.codes/work/eq-math)**: a deployed Indonesian math-learning product with role-based flows, strict TypeScript, SQLite, and CI. Full case study at the link.
-- **Bigswap v2**: a Go and EVM event pipeline with RPC retry logic, scoring, Telegram alerts, and operational metrics.
-- **Spot Signal Lab**: deterministic, paper-only research automation with Hermes cron jobs and SQLite FTS memory.
-- **Pi Vision**: a small wrapper that lets coding agents without vision read images.
-- **Migrate**: a scroll-driven 3D portfolio I built for a friend with Next.js, Motion, Lenis, and R3F.
+## Contact
 
-The repositories are private. I show the scope here and publish sanitized case studies on [katsu.codes](https://katsu.codes).
+I am looking for a junior role in AI-assisted product building, AI automation, QA, or implementation, remote or in Surabaya.
 
-## Stack
-
-<p>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Next.js-11110f?style=flat-square&logo=next.js&logoColor=white" alt="Next.js">
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
-  <img src="https://img.shields.io/badge/Three.js-11110f?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js">
-  <img src="https://img.shields.io/badge/Tailwind_v4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
-  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini">
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite">
-  <img src="https://img.shields.io/badge/OpenCode-11110f?style=flat-square&logoColor=white" alt="OpenCode">
-</p>
-
-## People I learned from
-
-[Matt Pocock](https://github.com/mattpocock) · [Mario Zechner](https://github.com/badlogic) ([website](https://mariozechner.at/)) · [Ben Davis](https://github.com/bmdavis419) · [Theo Browne](https://github.com/t3dotgg)
-
-## Connect
-
-[katsu.codes](https://katsu.codes) · [LinkedIn](https://linkedin.com/in/muhammad-naufal-mahdi-58a6291a4) · [Discord](https://discord.com/users/940513195108483092) · [Email](mailto:hello@katsu.codes)
-
-<sub>I build in public when it helps and keep private work private.</sub>
+[CV (PDF)](https://katsu.codes/muhammad-naufal-mahdi-cv.pdf) · [LinkedIn](https://linkedin.com/in/muhammad-naufal-mahdi-58a6291a4) · [Email](mailto:hello@katsu.codes)
