@@ -1,0 +1,19 @@
+README.md
+  s_b036da963b674e::t_7ee30decf78cb8 5,7-16,31-34,45-47
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d8be15d67d12bdaf97c7cc112e5a0e60b0127973",
+  "prompts": {},
+  "sessions": {
+    "s_b036da963b674e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2b140-0166-7210-86e5-27139d2c2ab6",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Muhammad Naufal Mahdi <053792227@ecampus.ut.ac.id>"
+    }
+  }
+}
